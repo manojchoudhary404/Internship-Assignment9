@@ -1,0 +1,8 @@
+//Merge Two Objects – Object.assign()
+
+function mergeObjects(obj1, obj2) {
+    return Object.assign({}, obj1, obj2);
+  }
+  
+  console.log(mergeObjects({ a: 1 }, { b: 2 }));
+  // { a: 1, b: 2 }
